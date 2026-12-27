@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="OpticReset">
+  <defs>
+    <radialGradient id="bgRadial" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#131D28"/>
+      <stop offset="65%" stop-color="#0B0F14"/>
+      <stop offset="100%" stop-color="#06090D"/>
+    </radialGradient>
+
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="irisFill" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0F766E" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="eyeStroke" x1="88" y1="168" x2="424" y2="344" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#99F6E4"/>
+      <stop offset="45%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+
+    <linearGradient id="infinityStroke" x1="172" y1="220" x2="340" y2="292" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CCFBF1"/>
+      <stop offset="50%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <radialGradient id="corePulse" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#99F6E4"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Full-bleed dark clinical canvas (zero corner artifacts on Android/iOS masks) -->
+  <rect width="512" height="512" fill="url(#bgRadial)"/>
+  <circle cx="256" cy="256" r="212" fill="url(#ambientGlow)"/>
+
+  <!-- Precision optical calibration ring & cardinal micro-ticks (inside 80% safe zone) -->
+  <circle cx="256" cy="256" r="184" fill="none" stroke="#2DD4BF" stroke-opacity="0.14" stroke-width="2.5"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#99F6E4" stroke-opacity="0.08" stroke-width="1.5" stroke-dasharray="4 10"/>
+  <g stroke="#2DD4BF" stroke-opacity="0.34" stroke-width="2.5" stroke-linecap="round">
+    <line x1="256" y1="64" x2="256" y2="78"/>
+    <line x1="256" y1="434" x2="256" y2="448"/>
+    <line x1="64" y1="256" x2="78" y2="256"/>
+    <line x1="434" y1="256" x2="448" y2="256"/>
+  </g>
+
+  <!-- Soft outer aura behind eye contour for depth without heavy blur filters -->
+  <path d="M98 256 C138 186 194 154 256 154 C318 154 374 186 414 256 C374 326 318 358 256 358 C194 358 138 326 98 256 Z"
+        fill="url(#irisFill)" stroke="#2DD4BF" stroke-opacity="0.16" stroke-width="24" stroke-linejoin="round"/>
+
+  <!-- Primary sculpted eye contour -->
+  <path d="M98 256 C138 186 194 154 256 154 C318 154 374 186 414 256 C374 326 318 358 256 358 C194 358 138 326 98 256 Z"
+        fill="none" stroke="url(#eyeStroke)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Delicate inner iris ring -->
+  <circle cx="256" cy="256" r="80" fill="none" stroke="#5EEAD4" stroke-opacity="0.22" stroke-width="3"/>
+
+  <!-- Mathematically symmetric Infinity Reset curve -->
+  <path d="M188 256 C188 228 214 214 236 228 C248 236 264 276 276 284 C298 298 324 284 324 256 C324 228 298 214 276 228 C264 236 248 276 236 284 C214 298 188 284 188 256 Z"
+        fill="none" stroke="#2DD4BF" stroke-opacity="0.20" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 256 C188 228 214 214 236 228 C248 236 264 276 276 284 C298 298 324 284 324 256 C324 228 298 214 276 228 C264 236 248 276 236 284 C214 298 188 284 188 256 Z"
+        fill="none" stroke="url(#infinityStroke)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Luminous focal center core -->
+  <circle cx="256" cy="256" r="14" fill="#2DD4BF" fill-opacity="0.28"/>
+  <circle cx="256" cy="256" r="7.5" fill="url(#corePulse)"/>
+</svg>

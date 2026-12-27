@@ -1,0 +1,65 @@
+{
+  "id": "./",
+  "name": "OpticReset — 2-Minute Guided Eye Relief",
+  "short_name": "OpticReset",
+  "description": "Relieve digital eye strain in 2 minutes with science-backed guided visual exercises, 20-20-20 dark rest, and a 20-second screen fatigue check. 100% free, zero sign-up, and private.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#0B0F14",
+  "theme_color": "#0B0F14",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "health",
+    "lifestyle",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "2-Minute Eye Relief",
+      "short_name": "Eye Relief",
+      "description": "Start a calm 2-minute guided visual eye reset",
+      "url": "./",
+      "icons": [
+        {
+          "src": "assets/icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "20-Second Fatigue Check",
+      "short_name": "Fatigue Check",
+      "description": "Check your screen freshness score in 20 seconds",
+      "url": "./",
+      "icons": [
+        {
+          "src": "assets/icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

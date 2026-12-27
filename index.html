@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="clinical-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0F14" />
+  <meta name="color-scheme" content="dark" />
+
+  <!-- Primary Global SEO Meta Tags -->
+  <title>OpticReset — 2-Minute Guided Eye Relief &amp; Screen Fatigue Check</title>
+  <meta
+    name="description"
+    content="Relieve digital eye strain in 2 minutes with science-backed guided visual exercises, 20-20-20 dark rest, and a 20-second screen fatigue check. 100% free, zero sign-up, and private."
+  />
+  <meta
+    name="keywords"
+    content="eye strain relief online, 2 minute eye exercise, screen fatigue test, 20 20 20 rule timer, dry eyes blink exercise, digital eye fatigue relief, OpticReset"
+  />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="OpticReset — 2-Minute Guided Eye Relief &amp; Screen Fatigue Check" />
+  <meta
+    property="og:description"
+    content="Rest tired screen eyes in 2 minutes. Science-backed visual exercises, gentle voice guidance, and instant screen freshness checks."
+  />
+  <meta property="og:image" content="assets/icon.svg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OpticReset — 2-Minute Guided Eye Relief" />
+  <meta
+    name="twitter:description"
+    content="Free, zero-login 2-minute visual eye-gym and 20-second screen fatigue check."
+  />
+
+  <!-- PWA & App Icons -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon.svg" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="OpticReset" />
+
+  <!-- Clean Typography (Inter for Global English + Noto Sans Devanagari for Pure Hindi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Structured Data (JSON-LD) for Global Search Trust -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "OpticReset",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web, Android, iOS",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Guided 2-minute visual eye relaxation exercises and 20-second screen fatigue check designed to ease digital eye strain."
+    }
+  </script>
+</head>
+<body>
+
+  <!-- =========================================================
+       1. SPLASH SCREEN — "THE BREATHING IRIS" OPENING ANIMATION
+       ========================================================= -->
+  <section id="screen-splash" class="fullscreen-layer splash-layer is-active" aria-label="Loading OpticReset">
+    <div class="splash-inner">
+      <div id="splash-iris" class="iris-stage" aria-hidden="true">
+        <span class="iris-ring iris-ring-outer"></span>
+        <span class="iris-ring iris-ring-mid"></span>
+        <span class="iris-core-dot"></span>
+        <svg class="iris-logo-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M8 32C14.5 20.5 22.8 15 32 15C41.2 15 49.5 20.5 56 32C49.5 43.5 41.2 49 32 49C22.8 49 14.5 43.5 8 32Z"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M21 32C21 28.5 24 26 27.2 27.6C29.5 28.8 34.5 35.2 36.8 36.4C40 38 43 35.5 43 32C43 28.5 40 26 36.8 27.6C34.5 28.8 29.5 35.2 27.2 36.4C24 38 21 35.5 21 32Z"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+      <h1 id="splash-brand" class="splash-title">OpticReset</h1>
+      <p id="splash-status" class="splash-status" data-i18n="splash_calibrating">Calibrating visual space...</p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       2. STRICT ONLINE-ONLY BLOCKER (BLOCKS USAGE WHEN OFFLINE)
+       ========================================================= -->
+  <section
+    id="screen-offline"
+    class="fullscreen-layer offline-layer"
+    role="alertdialog"
+    aria-modal="true"
+    aria-labelledby="offline-title"
+    hidden
+  >
+    <div class="offline-card">
+      <div class="offline-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="2" y1="2" x2="22" y2="22"></line>
+          <path d="M8.5 16.5a5 5 0 0 1 7 0"></path>
+          <path d="M2 8.82a15 15 0 0 1 4.17-2.65"></path>
+          <path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76"></path>
+          <path d="M16.85 11.25a10 10 0 0 1 2.22 1.68"></path>
+          <path d="M5 13a10 10 0 0 1 5.24-2.76"></path>
+          <circle cx="12" cy="20" r="1"></circle>
+        </svg>
+      </div>
+      <h2 id="offline-title" class="offline-title" data-i18n="offline_title">Internet Connection Required</h2>
+      <p id="offline-status-msg" class="offline-desc" data-i18n="offline_desc">
+        OpticReset requires an active internet connection to run guided visual sessions and voice assistance. Please reconnect and try again.
+      </p>
+      <button type="button" id="offline-retry-btn" class="btn btn-primary btn-full" data-i18n="offline_retry">
+        Check Connection &amp; Retry
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. FIRST-TIME PERSONALIZATION ONBOARDING
+       ========================================================= -->
+  <section id="screen-onboarding" class="fullscreen-layer onboarding-layer" aria-labelledby="onboard-heading" hidden>
+    <div class="onboarding-container">
+      <div class="onboarding-top">
+        <div class="brand-inline">
+          <svg class="brand-svg-sm" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M8 32C14.5 20.5 22.8 15 32 15C41.2 15 49.5 20.5 56 32C49.5 43.5 41.2 49 32 49C22.8 49 14.5 43.5 8 32Z" stroke="currentColor" stroke-width="3" />
+            <path d="M21 32C21 28.5 24 26 27.2 27.6C29.5 28.8 34.5 35.2 36.8 36.4C40 38 43 35.5 43 32C43 28.5 40 26 36.8 27.6C34.5 28.8 29.5 35.2 27.2 36.4C24 38 21 35.5 21 32Z" stroke="currentColor" stroke-width="3" />
+          </svg>
+          <span>OpticReset</span>
+        </div>
+        <button type="button" id="onboard-lang-toggle" class="lang-pill" aria-label="Switch Language">
+          <span class="lang-opt is-active" data-lang-label="en">EN</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-opt" data-lang-label="hi">हि</span>
+        </button>
+      </div>
+
+      <div class="onboarding-card">
+        <span class="eyebrow-badge" data-i18n="onboard_badge">Personal Visual Wellness</span>
+        <h2 id="onboard-heading" class="onboard-heading" data-i18n="onboard_title">
+          Let's personalize your eye relief guide
+        </h2>
+        <p class="onboard-sub" data-i18n="onboard_subtitle">
+          No account or password needed. Your name and progress stay privately on your device.
+        </p>
+
+        <form id="onboard-form" class="onboard-form" novalidate>
+          <div class="form-group">
+            <label for="onboard-name" class="form-label" data-i18n="onboard_name_label">What is your name?</label>
+            <input
+              type="text"
+              id="onboard-name"
+              class="form-input"
+              maxlength="32"
+              autocomplete="given-name"
+              placeholder="e.g. Rohan"
+              data-i18n-placeholder="onboard_name_placeholder"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="onboard-callname" class="form-label" data-i18n="onboard_callname_label">
+              How should your voice assistant address you?
+            </label>
+            <input
+              type="text"
+              id="onboard-callname"
+              class="form-input"
+              maxlength="40"
+              placeholder="Pick a suggestion below or type your own"
+              data-i18n-placeholder="onboard_callname_placeholder"
+              required
+            />
+            <div id="onboard-chips" class="chips-wrap" role="group" aria-label="Suggested address styles">
+              <!-- Dynamically populated by js/i18n.js & js/app.js as user types -->
+            </div>
+          </div>
+
+          <div class="onboard-trust-row" data-i18n="trust_strip_short">
+            No Sign-up • No Tracking • 100% On-Device
+          </div>
+
+          <button type="submit" id="onboard-start-btn" class="btn btn-primary btn-lg btn-full" data-i18n="onboard_cta">
+            Begin My Personal Space
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. MAIN APPLICATION SHELL
+       ========================================================= -->
+  <div id="app-shell" class="app-shell" hidden>
+
+    <!-- Persistent Top Header -->
+    <header id="app-header" class="app-header">
+      <div class="header-inner">
+        <button type="button" id="header-logo-btn" class="brand-btn" aria-label="Go to Home">
+          <svg class="brand-svg-sm" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M8 32C14.5 20.5 22.8 15 32 15C41.2 15 49.5 20.5 56 32C49.5 43.5 41.2 49 32 49C22.8 49 14.5 43.5 8 32Z" stroke="currentColor" stroke-width="3" />
+            <path d="M21 32C21 28.5 24 26 27.2 27.6C29.5 28.8 34.5 35.2 36.8 36.4C40 38 43 35.5 43 32C43 28.5 40 26 36.8 27.6C34.5 28.8 29.5 35.2 27.2 36.4C24 38 21 35.5 21 32Z" stroke="currentColor" stroke-width="3" />
+          </svg>
+          <span class="brand-wordmark">OpticReset</span>
+          <span id="network-indicator" class="net-dot is-online" title="Online"></span>
+        </button>
+
+        <div class="header-controls">
+          <button type="button" id="btn-lang-toggle" class="lang-pill" aria-label="Switch Language">
+            <span class="lang-opt is-active" data-lang-label="en">EN</span>
+            <span class="lang-sep">|</span>
+            <span class="lang-opt" data-lang-label="hi">हि</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-voice-toggle"
+            class="icon-pill voice-pill is-on"
+            aria-pressed="true"
+            aria-label="Toggle Voice Assistant"
+          >
+            <svg class="icon-voice-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <svg class="icon-voice-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <line x1="23" y1="9" x2="17" y2="15"></line>
+              <line x1="17" y1="9" x2="23" y2="15"></line>
+            </svg>
+            <span class="voice-pill-label" data-i18n="voice_on">Voice On</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Viewport Container -->
+    <main id="app-main" class="app-main">
+
+      <!-- =====================================================
+           VIEW A: HOME SCREEN
+           ===================================================== -->
+      <section id="view-home" class="app-view is-active" aria-labelledby="home-greeting-title">
+        <div class="container">
+
+          <!-- Personalized Greeting + Trust Badge -->
+          <div class="home-hero-intro">
+            <div class="trust-pill" data-i18n="trust_strip_full">
+              <span class="trust-dot"></span>
+              No Sign-up • No Tracking • 100% On-Device
+            </div>
+            <h1 id="home-greeting-title" class="greeting-title" data-i18n="home_greeting_default">
+              Give your eyes a calm reset
+            </h1>
+            <p id="home-greeting-sub" class="greeting-sub" data-i18n="home_sub_default">
+              Choose a 2-minute guided eye relief or check your screen fatigue right now.
+            </p>
+          </div>
+
+          <!-- Primary Action Grid (Both Choices Immediately Visible) -->
+          <div class="action-grid">
+
+            <!-- Primary Card 1: 2-Minute Guided Eye Relief -->
+            <article class="feature-card feature-card-primary">
+              <div class="card-head-row">
+                <span class="card-tag tag-emerald" data-i18n="home_relief_tag">Daily Relief • 2 Min</span>
+                <span class="card-badge-free" data-i18n="badge_free">Free</span>
+              </div>
+              <h2 class="card-title" data-i18n="home_relief_title">2-Minute Guided Eye Relief</h2>
+              <p class="card-desc" data-i18n="home_relief_desc">
+                Infinity orbit tracking, slow blink sync, near-far focus shift, and 20-20-20 dark rest with a calm voice guide.
+              </p>
+
+              <!-- 3 Preset Relief Modes -->
+              <div class="mode-selector-wrap">
+                <span class="mode-selector-label" data-i18n="home_select_mode">Select Session Mode</span>
+                <div id="relief-mode-selector" class="mode-pills" role="radiogroup" aria-label="Eye Relief Modes">
+                  <button type="button" class="mode-pill is-selected" data-relief-mode="office" aria-checked="true">
+                    <span class="mode-pill-name" data-i18n="mode_office_short">Office / Study</span>
+                    <span class="mode-pill-meta" data-i18n="mode_instant">Instant</span>
+                  </button>
+                  <button type="button" class="mode-pill" data-relief-mode="gamer" aria-checked="false">
+                    <span class="mode-pill-name" data-i18n="mode_gamer_short">Gamer Reflex</span>
+                    <span class="mode-pill-meta" data-i18n="mode_sponsor_free">Ad-Supported</span>
+                  </button>
+                  <button type="button" class="mode-pill" data-relief-mode="night" aria-checked="false">
+                    <span class="mode-pill-name" data-i18n="mode_night_short">Night Wind-Down</span>
+                    <span class="mode-pill-meta" data-i18n="mode_sponsor_free">Ad-Supported</span>
+                  </button>
+                </div>
+              </div>
+
+              <button type="button" id="btn-start-relief" class="btn btn-primary btn-lg btn-full">
+                <span data-i18n="home_relief_cta">Start 2-Minute Eye Relief</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </article>
+
+            <!-- Primary Card 2: 20-Second Screen Fatigue Check -->
+            <article class="feature-card feature-card-secondary">
+              <div class="card-head-row">
+                <span class="card-tag tag-subtle" data-i18n="home_test_tag">Quick Check • 20 Sec</span>
+                <span class="card-badge-free" data-i18n="badge_free">Free</span>
+              </div>
+              <h2 class="card-title" data-i18n="home_test_title">20-Second Fatigue Check</h2>
+              <p class="card-desc" data-i18n="home_test_desc">
+                Spot the subtle shade difference across adaptive grids to measure your visual freshness score and compare with your last check.
+              </p>
+
+              <div class="test-mini-highlights">
+                <span class="mini-chip" data-i18n="home_test_feat_1">Before vs After Tracking</span>
+                <span class="mini-chip" data-i18n="home_test_feat_2">Shareable Score Card</span>
+              </div>
+
+              <button type="button" id="btn-start-test" class="btn btn-secondary btn-lg btn-full">
+                <span data-i18n="home_test_cta">Check My Eye Freshness</span>
+              </button>
+            </article>
+
+          </div>
+
+          <!-- Gentle Post-First-Session Notification Prompt (Hidden until 1st session completed) -->
+          <div id="notif-prompt-card" class="notif-prompt-card" hidden>
+            <div class="notif-prompt-body">
+              <h3 class="notif-prompt-title" data-i18n="notif_prompt_title">
+                Want gentle daily eye reminders at your best hours?
+              </h3>
+              <p class="notif-prompt-desc" data-i18n="notif_prompt_desc">
+                We learn when you naturally take screen breaks and send 3 to 5 friendly reminders — pausing automatically if you are busy.
+              </p>
+            </div>
+            <div class="notif-prompt-actions">
+              <button type="button" id="btn-enable-notif-prompt" class="btn btn-primary btn-sm" data-i18n="notif_prompt_enable">
+                Enable Reminders
+              </button>
+              <button type="button" id="btn-dismiss-notif-prompt" class="btn btn-ghost btn-sm" data-i18n="notif_prompt_later">
+                Not Now
+              </button>
+            </div>
+          </div>
+
+          <!-- Personal Relief Snapshot (Below Primary Actions) -->
+          <section id="home-stats-card" class="snapshot-card" aria-label="Daily eye wellness snapshot">
+            <div class="snapshot-header">
+              <h3 class="section-sm-title" data-i18n="home_snapshot_title">Your Relief Pulse</h3>
+              <button type="button" id="btn-home-view-history" class="link-btn" data-i18n="home_view_history">
+                Full History
+              </button>
+            </div>
+
+            <div class="snapshot-metrics">
+              <div class="metric-box">
+                <span class="metric-label" data-i18n="stat_streak">Daily Streak</span>
+                <strong id="home-streak-val" class="metric-val">0d</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label" data-i18n="stat_today_reliefs">Today's Reliefs</span>
+                <strong id="home-today-reliefs" class="metric-val">0</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label" data-i18n="stat_last_score">Last Freshness</span>
+                <strong id="home-last-score" class="metric-val">--</strong>
+              </div>
+            </div>
+
+            <div class="mini-chart-wrap">
+              <canvas id="home-mini-chart" width="600" height="120" aria-label="7-day visual freshness trend"></canvas>
+            </div>
+          </section>
+
+          <!-- Clean Ad Slot #1 (Strictly Below-the-Fold, Outside Exercise Zone) -->
+          <aside id="ad-slot-home" class="ad-slot-card" data-ad-slot="home_banner" aria-label="Sponsored message">
+            <span class="ad-label" data-i18n="ad_label">Advertisement</span>
+            <div class="ad-slot-inner" id="ad-slot-home-inner">
+              <!-- Managed centrally by js/ads.js -->
+            </div>
+          </aside>
+
+          <!-- The Science Behind OpticReset (Trust & Authority) -->
+          <section id="science-section" class="content-section" aria-labelledby="science-heading">
+            <h2 id="science-heading" class="section-heading" data-i18n="science_heading">
+              Why a 2-Minute Visual Reset Works
+            </h2>
+            <p class="section-intro" data-i18n="science_intro">
+              Built around established ergonomic and visual relaxation principles to ease everyday digital screen strain.
+            </p>
+
+            <div class="science-grid">
+              <article class="science-card">
+                <span class="science-stat">15 &rarr; 5 / min</span>
+                <h3 class="science-card-title" data-i18n="science_card1_title">Restores Natural Blink Rate</h3>
+                <p class="science-card-desc" data-i18n="science_card1_desc">
+                  Staring at screens drops your blink rate by over 60%, evaporating tear film. Slow Blink Sync gently rehydrates dry eyes.
+                </p>
+              </article>
+
+              <article class="science-card">
+                <span class="science-stat">20-20-20</span>
+                <h3 class="science-card-title" data-i18n="science_card2_title">Relaxes Focusing Muscles</h3>
+                <p class="science-card-desc" data-i18n="science_card2_desc">
+                  Recommended by eye-care specialists, shifting focus away from close screens and resting in darkness releases ciliary muscle tension.
+                </p>
+              </article>
+
+              <article class="science-card">
+                <span class="science-stat">6 Muscles</span>
+                <h3 class="science-card-title" data-i18n="science_card3_title">Smooth Ocular Mobility</h3>
+                <p class="science-card-desc" data-i18n="science_card3_desc">
+                  Following a slow Figure-8 infinity orb stretches all six extraocular muscles locked in a single narrow screen focal plane.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <!-- High-Intent Global SEO FAQ Section -->
+          <section id="faq-section" class="content-section" aria-labelledby="faq-heading">
+            <h2 id="faq-heading" class="section-heading" data-i18n="faq_heading">Frequently Asked Questions</h2>
+
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary class="faq-q" data-i18n="faq_q1">How often should I do the 2-minute eye relief session?</summary>
+                <p class="faq-a" data-i18n="faq_a1">
+                  Most desk workers, students, and gamers benefit from 2 to 4 short sessions throughout the day — especially during midday screen fatigue and before winding down at night.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary class="faq-q" data-i18n="faq_q2">Is the 20-second Fatigue Check a medical eye exam?</summary>
+                <p class="faq-a" data-i18n="faq_a2">
+                  No. It is a wellness self-check that tracks visual contrast response and reaction speed to help you notice screen tiredness. Always consult a licensed optometrist for medical concerns.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary class="faq-q" data-i18n="faq_q3">Why is OpticReset dark-themed with soft emerald accents?</summary>
+                <p class="faq-a" data-i18n="faq_a3">
+                  Bright white backgrounds intensify glare on already strained eyes. Deep charcoal (#0B0F14) and calm emerald tones minimize visual harshness while guiding smooth eye movement.
+                </p>
+              </details>
+
+              <details class="faq-item">
+                <summary class="faq-q" data-i18n="faq_q4">Is my name or eye check history uploaded to any server?</summary>
+                <p class="faq-a" data-i18n="faq_a4">
+                  Never. Your name, assistant preference, streaks, and check history remain strictly inside your own device storage, with optional manual JSON backup whenever you want.
+                </p>
+              </details>
+            </div>
+          </section>
+
+          <!-- Trust Footer & Wellness Notice -->
+          <footer id="app-footer" class="app-footer">
+            <p class="wellness-notice" data-i18n="wellness_notice">
+              <strong>Wellness Notice:</strong> OpticReset is a digital visual relaxation and screen-break tool. It does not diagnose, treat, cure, or replace advice from a qualified eye-care professional.
+            </p>
+            <nav class="footer-links" aria-label="Trust and Legal Information">
+              <button type="button" class="footer-link" data-trust-modal="about" data-i18n="trust_about">About OpticReset</button>
+              <button type="button" class="footer-link" data-trust-modal="science" data-i18n="trust_science">Science &amp; Method</button>
+              <button type="button" class="footer-link" data-trust-modal="privacy" data-i18n="trust_privacy">Privacy Policy</button>
+              <button type="button" class="footer-link" data-trust-modal="terms" data-i18n="trust_terms">Terms of Use</button>
+              <button type="button" class="footer-link" data-trust-modal="contact" data-i18n="trust_contact">Contact</button>
+            </nav>
+            <p class="footer-copy">&copy; 2026 OpticReset • <span data-i18n="footer_tagline">Calm Vision for Screen Lives</span></p>
+          </footer>
+
+        </div>
+      </section>
+
+      <!-- =====================================================
+           VIEW B: UNIVERSAL PREP SCREEN (VOICE BRIEFING + LOCKED BEGIN)
+           ===================================================== -->
+      <section id="view-prep" class="app-view prep-view" aria-labelledby="prep-title" hidden>
+        <div class="prep-shell">
+          <div class="view-topbar">
+            <button type="button" id="btn-prep-back" class="btn-back" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+              <span data-i18n="btn_back">Back</span>
+            </button>
+            <span id="prep-badge" class="stage-pill">2-Minute Eye Relief</span>
+          </div>
+
+          <div class="prep-center">
+            <div id="prep-icon" class="prep-orb" aria-hidden="true">
+              <span class="prep-orb-ring"></span>
+              <span class="prep-orb-dot"></span>
+            </div>
+
+            <h2 id="prep-title" class="prep-title">Prepare Your Gaze</h2>
+            <p id="prep-instruction" class="prep-instruction">
+              Relax your shoulders and keep your head still. Follow the soft green light using only your eyes.
+            </p>
+
+            <div id="prep-voice-state" class="prep-voice-state">
+              <span class="wave-bars" aria-hidden="true">
+                <i></i><i></i><i></i><i></i>
+              </span>
+              <span id="prep-voice-label" data-i18n="prep_listening">Assistant is guiding you...</span>
+            </div>
+          </div>
+
+          <div class="prep-footer">
+            <button type="button" id="btn-prep-begin" class="btn btn-primary btn-lg btn-full is-locked" disabled>
+              <span id="btn-prep-begin-text" data-i18n="prep_wait_btn">Listening to Guide...</span>
+            </button>
+            <p id="prep-skip-note" class="prep-hint" data-i18n="prep_hint">
+              Button activates automatically as soon as the instruction finishes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           VIEW C: 20-SECOND SCREEN FATIGUE TEST (AD-FREE ZONE)
+           ===================================================== -->
+      <section id="view-test" class="app-view stage-view ad-free-zone" aria-label="20-Second Eye Fatigue Check" hidden>
+        <div class="stage-shell">
+          <div class="stage-hud">
+            <button type="button" id="btn-test-exit" class="btn-back btn-back-sm" aria-label="Exit Check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+              <span data-i18n="btn_exit">Exit</span>
+            </button>
+
+            <div class="hud-pills">
+              <span class="hud-pill">
+                <small data-i18n="hud_level">Level</small>
+                <strong id="test-level">1</strong>
+              </span>
+              <span class="hud-pill hud-pill-accent">
+                <small data-i18n="hud_time">Time</small>
+                <strong id="test-timer">20.0s</strong>
+              </span>
+              <span class="hud-pill">
+                <small data-i18n="hud_accuracy">Accuracy</small>
+                <strong id="test-accuracy">100%</strong>
+              </span>
+            </div>
+          </div>
+
+          <div class="test-stage-body">
+            <p id="test-prompt-line" class="stage-subtitle" data-i18n="test_tap_odd">
+              Tap the single tile with a slightly different shade
+            </p>
+            <div id="test-grid" class="fatigue-grid" role="grid" aria-label="Color contrast grid">
+              <!-- Dynamically rendered by js/fatigue-test.js -->
+            </div>
+            <div id="test-feedback-pill" class="feedback-pill" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           VIEW D: 2-MINUTE GUIDED EYE RELIEF (60FPS AD-FREE ZONE)
+           ===================================================== -->
+      <section id="view-relief" class="app-view stage-view relief-stage-view ad-free-zone" aria-label="2-Minute Guided Eye Relief" hidden>
+        <div class="stage-shell">
+          <div class="stage-hud">
+            <button type="button" id="btn-relief-exit" class="btn-back btn-back-sm" aria-label="Exit Relief">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+              <span data-i18n="btn_exit">Exit</span>
+            </button>
+
+            <div class="relief-hud-meta">
+              <span id="relief-mode-badge" class="stage-pill">Office Reset</span>
+              <span id="relief-step-counter" class="step-counter">1 / 4</span>
+            </div>
+
+            <div class="hud-pill hud-pill-accent">
+              <strong id="relief-timer">02:00</strong>
+            </div>
+          </div>
+
+          <!-- 4-Step Progress Track -->
+          <div class="relief-progress-track" aria-hidden="true">
+            <div id="relief-progress-bar" class="relief-progress-fill" style="width: 0%;"></div>
+          </div>
+
+          <!-- Active Exercise Canvas Stage -->
+          <div class="relief-canvas-wrap">
+            <div class="relief-step-header">
+              <h2 id="relief-step-title" class="relief-step-title">Infinity Orbit</h2>
+              <p id="relief-cue-text" class="relief-cue-text">Follow the glowing orb using only your eyes</p>
+            </div>
+
+            <canvas id="relief-canvas" class="relief-canvas" aria-label="Guided visual eye exercise animation"></canvas>
+
+            <!-- Between-Step Calm Auto-Transition Overlay -->
+            <div id="relief-transition-overlay" class="relief-transition" hidden>
+              <span id="relief-transition-step" class="eyebrow-badge">Next Phase</span>
+              <h3 id="relief-transition-title" class="transition-title">Slow Blink Sync</h3>
+              <p id="relief-transition-desc" class="transition-desc">
+                Soften your gaze and blink gently in rhythm with the circle.
+              </p>
+              <div id="relief-transition-count" class="transition-count">3</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           VIEW E: UNIFIED RESULT & COMPARISON SCREEN
+           ===================================================== -->
+      <section id="view-result" class="app-view result-view" aria-label="Session Results" hidden>
+        <div class="container result-container">
+
+          <div class="view-topbar">
+            <button type="button" id="btn-result-home" class="btn-back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+              <span data-i18n="nav_home">Home</span>
+            </button>
+            <span id="result-type-pill" class="stage-pill" data-i18n="result_pill_check">Screen Freshness Report</span>
+          </div>
+
+          <!-- BLOCK E1: FATIGUE TEST RESULT -->
+          <div id="result-test-block" class="result-card" hidden>
+            <!-- Before vs After Relief Banner (Visible when re-checking after Eye Relief) -->
+            <div id="result-before-after-banner" class="before-after-banner" hidden>
+              <span class="ba-tag" data-i18n="ba_tag">Before vs After Relief</span>
+              <strong id="result-ba-text">+14% fresher after your 2-minute reset</strong>
+            </div>
+
+            <!-- Score Ring -->
+            <div class="score-ring-wrap">
+              <svg class="score-ring-svg" viewBox="0 0 140 140" aria-hidden="true">
+                <circle class="score-ring-bg" cx="70" cy="70" r="60"></circle>
+                <circle id="result-ring-progress" class="score-ring-fg" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <div class="score-ring-center">
+                <strong id="result-score-num" class="score-number">84%</strong>
+                <span id="result-status-badge" class="score-status">Fresh Vision</span>
+              </div>
+            </div>
+
+            <!-- Comparison vs Previous Check -->
+            <div id="result-delta-pill" class="delta-pill">
+              Baseline saved for future comparisons
+            </div>
+
+            <!-- Test Breakdown Metrics -->
+            <div class="result-metrics-row">
+              <div class="metric-box">
+                <span class="metric-label" data-i18n="result_level_reached">Level Reached</span>
+                <strong id="result-level-val" class="metric-val">12</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label" data-i18n="result_avg_speed">Avg Response</span>
+                <strong id="result-reaction-val" class="metric-val">1.3s</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label" data-i18n="hud_accuracy">Accuracy</span>
+                <strong id="result-accuracy-val" class="metric-val">94%</strong>
+              </div>
+            </div>
+
+            <!-- Assistant Explanation Card -->
+            <div class="assistant-summary-box">
+              <span class="assistant-summary-label" data-i18n="assistant_insight_label">Assistant Insight</span>
+              <p id="result-assistant-note" class="assistant-summary-text"></p>
+            </div>
+
+            <!-- Direct Bridge to 2-Minute Eye Relief (Always Encouraged) -->
+            <button type="button" id="btn-result-to-relief" class="btn btn-primary btn-lg btn-full">
+              <span data-i18n="result_cta_relief">Start 2-Minute Eye Relief Now</span>
+            </button>
+
+            <!-- Shareable Score Card & Retest Actions -->
+            <div class="result-secondary-actions">
+              <button type="button" id="btn-share-card" class="btn btn-secondary btn-sm" data-i18n="btn_share_score">
+                Share Score Card
+              </button>
+              <button type="button" id="btn-download-card" class="btn btn-secondary btn-sm" data-i18n="btn_download_card">
+                Save PNG
+              </button>
+              <button type="button" id="btn-retest-direct" class="btn btn-ghost btn-sm" data-i18n="btn_recheck">
+                Check Again
+              </button>
+            </div>
+
+            <!-- Offscreen Canvas for Auto-Generated Viral Share Card PNG -->
+            <canvas id="share-card-canvas" width="1080" height="1080" hidden></canvas>
+          </div>
+
+          <!-- BLOCK E2: EYE RELIEF COMPLETION -->
+          <div id="result-relief-block" class="result-card" hidden>
+            <div class="relief-done-emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+
+            <h2 class="relief-done-title" data-i18n="relief_done_title">Eye Reset Complete</h2>
+            <p id="relief-done-mode" class="relief-done-meta">Office / Study Reset • 2 Minutes</p>
+
+            <div class="relief-streak-badge">
+              <span data-i18n="relief_streak_label">Active Streak:</span>
+              <strong id="relief-done-streak">1 Day</strong>
+            </div>
+
+            <div class="assistant-summary-box">
+              <span class="assistant-summary-label" data-i18n="assistant_insight_label">Assistant Insight</span>
+              <p id="relief-assistant-note" class="assistant-summary-text"></p>
+            </div>
+
+            <!-- Re-Check Hook (Test -> Relief -> Re-Check Loop) -->
+            <button type="button" id="btn-relief-to-recheck" class="btn btn-primary btn-lg btn-full">
+              <span data-i18n="relief_cta_recheck">Re-Check Eye Freshness (20s)</span>
+            </button>
+
+            <button type="button" id="btn-relief-back-home" class="btn btn-ghost btn-full" data-i18n="btn_back_home">
+              Return to Home
+            </button>
+          </div>
+
+          <!-- Clean Ad Slot #2 (Post-Session Summary Zone) -->
+          <aside id="ad-slot-result" class="ad-slot-card" data-ad-slot="result_native" aria-label="Sponsored message">
+            <span class="ad-label" data-i18n="ad_label">Advertisement</span>
+            <div class="ad-slot-inner" id="ad-slot-result-inner">
+              <!-- Managed centrally by js/ads.js -->
+            </div>
+          </aside>
+
+          <!-- Calm Contextual Eye-Comfort Affiliate Card (Managed by js/ads.js) -->
+          <aside id="affiliate-card-result" class="affiliate-card" aria-label="Recommended eye comfort tools" hidden>
+            <div class="affiliate-head">
+              <span class="affiliate-eyebrow" data-i18n="affiliate_eyebrow">Tools That Help Between Sessions</span>
+              <span class="affiliate-disclosure" data-i18n="affiliate_disclosure">Partner Picks</span>
+            </div>
+            <div id="affiliate-list" class="affiliate-list">
+              <!-- Populated by js/ads.js -->
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- =====================================================
+           VIEW F: HISTORY & PROGRESS LOG TAB
+           ===================================================== -->
+      <section id="view-history" class="app-view" aria-labelledby="history-heading" hidden>
+        <div class="container">
+          <div class="page-head">
+            <h1 id="history-heading" class="page-title" data-i18n="history_title">Your Eye Wellness History</h1>
+            <p class="page-sub" data-i18n="history_subtitle">
+              Track how screen hours and 2-minute resets impact your daily visual freshness.
+            </p>
+          </div>
+
+          <!-- Top 3 Summary Stats -->
+          <div class="stats-grid-3">
+            <div class="stat-card">
+              <span class="stat-card-label" data-i18n="hist_stat_reliefs">Total Reliefs</span>
+              <strong id="hist-total-reliefs" class="stat-card-val">0</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card-label" data-i18n="hist_stat_avg">Avg Freshness</span>
+              <strong id="hist-avg-freshness" class="stat-card-val">--</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card-label" data-i18n="hist_stat_streak">Current Streak</span>
+              <strong id="hist-current-streak" class="stat-card-val">0d</strong>
+            </div>
+          </div>
+
+          <!-- 7-Day Visual Trend Graph -->
+          <div class="panel-card">
+            <div class="panel-head">
+              <h2 class="panel-title" data-i18n="hist_chart_title">7-Day Visual Freshness Trend</h2>
+              <span class="panel-note" data-i18n="hist_chart_note">0–100% Scale</span>
+            </div>
+            <div class="trend-chart-wrap">
+              <canvas id="history-trend-canvas" width="640" height="200" aria-label="7-day freshness trend chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="filter-bar" role="tablist" aria-label="Filter History">
+            <button type="button" class="filter-pill is-active" data-hist-filter="all" role="tab" aria-selected="true" data-i18n="hist_filter_all">
+              All Activity
+            </button>
+            <button type="button" class="filter-pill" data-hist-filter="test" role="tab" aria-selected="false" data-i18n="hist_filter_tests">
+              Fatigue Checks
+            </button>
+            <button type="button" class="filter-pill" data-hist-filter="relief" role="tab" aria-selected="false" data-i18n="hist_filter_reliefs">
+              Eye Reliefs
+            </button>
+          </div>
+
+          <!-- Detailed Log List -->
+          <div id="history-list" class="history-list">
+            <!-- Dynamically rendered by js/history-ui.js -->
+          </div>
+
+          <!-- Empty State -->
+          <div id="history-empty" class="empty-state" hidden>
+            <p class="empty-title" data-i18n="hist_empty_title">No sessions recorded yet</p>
+            <p class="empty-desc" data-i18n="hist_empty_desc">
+              Complete your first 20-second check or 2-minute relief to build your personal progress timeline.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           VIEW G: SETTINGS, NOTIFICATIONS & BACKUP TAB
+           ===================================================== -->
+      <section id="view-settings" class="app-view" aria-labelledby="settings-heading" hidden>
+        <div class="container">
+          <div class="page-head">
+            <h1 id="settings-heading" class="page-title" data-i18n="settings_title">Settings &amp; Personalization</h1>
+            <p class="page-sub" data-i18n="settings_subtitle">
+              Customize how OpticReset speaks to you, reminds you, and stores your local history.
+            </p>
+          </div>
+
+          <!-- Settings Card 1: Profile & Call-Name -->
+          <div class="panel-card settings-card">
+            <h2 class="panel-title" data-i18n="set_profile_title">Your Profile &amp; Address Style</h2>
+            <div class="form-group">
+              <label for="set-name" class="form-label" data-i18n="onboard_name_label">What is your name?</label>
+              <input type="text" id="set-name" class="form-input" maxlength="32" />
+            </div>
+            <div class="form-group">
+              <label for="set-callname" class="form-label" data-i18n="onboard_callname_label">
+                How should your voice assistant address you?
+              </label>
+              <input type="text" id="set-callname" class="form-input" maxlength="40" />
+              <div id="set-chips" class="chips-wrap" role="group" aria-label="Address style suggestions"></div>
+            </div>
+            <button type="button" id="btn-save-profile" class="btn btn-primary btn-sm" data-i18n="set_save_profile">
+              Save Profile
+            </button>
+          </div>
+
+          <!-- Settings Card 2: Language & Voice Controls -->
+          <div class="panel-card settings-card">
+            <h2 class="panel-title" data-i18n="set_audio_title">Language &amp; Voice Assistant</h2>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong data-i18n="set_lang_label">App &amp; Voice Language</strong>
+                <small data-i18n="set_lang_desc">Switches all screens, voice guidance, and reminders cleanly.</small>
+              </div>
+              <div class="segmented-control">
+                <button type="button" id="set-lang-en" class="seg-btn is-active" data-set-lang="en">English</button>
+                <button type="button" id="set-lang-hi" class="seg-btn" data-set-lang="hi">हिंदी</button>
+              </div>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong data-i18n="set_voice_label">Voice Guidance</strong>
+                <small data-i18n="set_voice_desc">Calm spoken instructions, 3-2-1 countdown, and score insights.</small>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="set-voice-toggle" checked />
+                <span class="switch-slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong data-i18n="set_chime_label">Singing Bowl Bell Chime</strong>
+                <small data-i18n="set_chime_desc">Soft chime for step shifts and ending the 20-second dark rest.</small>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="set-chime-toggle" checked />
+                <span class="switch-slider"></span>
+              </label>
+            </div>
+
+            <button type="button" id="btn-test-voice" class="btn btn-secondary btn-sm" data-i18n="set_test_voice">
+              Preview Voice &amp; Bell Chime
+            </button>
+          </div>
+
+          <!-- Settings Card 3: Smart Habit Notification System -->
+          <div class="panel-card settings-card">
+            <div class="panel-head">
+              <h2 class="panel-title" data-i18n="set_notif_title">Smart Friendly Reminders</h2>
+              <span id="set-notif-status" class="status-tag">Off</span>
+            </div>
+            <p class="panel-desc" data-i18n="set_notif_intro">
+              Sends 3 to 5 friendly reminders per day tuned to your most active hours. Automatically pauses after 2 unopened alerts and respects quiet hours (10:30 PM – 8:30 AM).
+            </p>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong data-i18n="set_notif_enable_label">Enable Smart Reminders</strong>
+                <small id="set-cooldown-status" data-i18n="set_notif_enable_desc">Adapts to your opening habits automatically.</small>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="set-notif-toggle" />
+                <span class="switch-slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-block">
+              <label class="form-label" data-i18n="set_morning_label">Morning Anchor Time</label>
+              <div id="set-morning-preset" class="preset-time-row">
+                <button type="button" class="chip-btn" data-morning-time="09:00">9:00 AM</button>
+                <button type="button" class="chip-btn is-active" data-morning-time="09:30">9:30 AM</button>
+                <button type="button" class="chip-btn" data-morning-time="10:00">10:00 AM</button>
+                <input type="time" id="set-morning-custom" class="time-input" value="09:30" aria-label="Custom morning reminder time" />
+              </div>
+            </div>
+
+            <div class="habit-hours-box">
+              <span class="habit-hours-label" data-i18n="set_peak_hours_label">Learned Peak Opening Hours:</span>
+              <span id="set-peak-hours-display" class="habit-hours-val" data-i18n="set_peak_learning">Learning your daily pattern...</span>
+            </div>
+
+            <button type="button" id="btn-test-notif" class="btn btn-secondary btn-sm" data-i18n="set_test_notif">
+              Send Sample Friendly Notification
+            </button>
+          </div>
+
+          <!-- Settings Card 4: Local Data & Backup -->
+          <div class="panel-card settings-card">
+            <h2 class="panel-title" data-i18n="set_data_title">Local Privacy &amp; Backup</h2>
+            <p class="panel-desc" data-i18n="set_data_desc">
+              All data lives only in this browser. Export a backup file anytime to move your history to another device.
+            </p>
+            <div class="backup-actions">
+              <button type="button" id="btn-export-backup" class="btn btn-secondary btn-sm" data-i18n="set_export">
+                Export JSON Backup
+              </button>
+              <button type="button" id="btn-import-backup" class="btn btn-secondary btn-sm" data-i18n="set_import">
+                Import Backup
+              </button>
+              <input type="file" id="input-import-file" accept="application/json,.json" hidden />
+            </div>
+            <div class="danger-zone">
+              <button type="button" id="btn-reset-app" class="btn btn-danger-ghost btn-sm" data-i18n="set_reset_all">
+                Clear All Local Data &amp; Reset
+              </button>
+            </div>
+          </div>
+
+          <!-- Settings Card 5: Trust & About Links -->
+          <div class="panel-card settings-card">
+            <h2 class="panel-title" data-i18n="set_trust_title">About &amp; Legal</h2>
+            <div class="settings-links-list">
+              <button type="button" class="settings-link-row" data-trust-modal="about" data-i18n="trust_about">About OpticReset</button>
+              <button type="button" class="settings-link-row" data-trust-modal="science" data-i18n="trust_science">Science &amp; Method</button>
+              <button type="button" class="settings-link-row" data-trust-modal="privacy" data-i18n="trust_privacy">Privacy Policy</button>
+              <button type="button" class="settings-link-row" data-trust-modal="terms" data-i18n="trust_terms">Terms of Use</button>
+              <button type="button" class="settings-link-row" data-trust-modal="contact" data-i18n="trust_contact">Contact</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Live Assistant Subtitle / Caption Bar (Works Even When Muted) -->
+    <div id="assistant-caption-bar" class="caption-bar" role="status" aria-live="polite" hidden>
+      <div class="caption-inner">
+        <span id="assistant-wave" class="caption-dot" aria-hidden="true"></span>
+        <p id="assistant-caption-text" class="caption-text"></p>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Bar (Auto-hidden during Active Test / Relief / Prep) -->
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Primary Navigation">
+      <button type="button" class="nav-item is-active" data-nav="home" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1V9.5z"></path>
+        </svg>
+        <span data-i18n="nav_home">Home</span>
+      </button>
+
+      <button type="button" class="nav-item" data-nav="history">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+        </svg>
+        <span data-i18n="nav_history">History</span>
+      </button>
+
+      <button type="button" class="nav-item" data-nav="settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+        <span data-i18n="nav_settings">Settings</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <!-- =========================================================
+       5. OVERLAYS & MODALS
+       ========================================================= -->
+
+  <!-- 3-2-1 Visual Countdown Overlay -->
+  <div id="overlay-countdown" class="countdown-overlay" aria-live="assertive" hidden>
+    <div class="countdown-ring">
+      <span id="countdown-number" class="countdown-number">3</span>
+    </div>
+    <p id="countdown-label" class="countdown-label" data-i18n="countdown_ready">Starting...</p>
+  </div>
+
+  <!-- Value-Unlock / Sponsor Pause Modal (For Gamer & Night Modes — 100% Free) -->
+  <div id="modal-unlock" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="unlock-title" hidden>
+    <div class="modal-card">
+      <span class="eyebrow-badge" data-i18n="unlock_badge">Free Ad-Supported Mode</span>
+      <h3 id="unlock-title" class="modal-title">
+        <span data-i18n="unlock_preparing">Preparing</span> <span id="unlock-mode-name">Gamer Reflex Reset</span>
+      </h3>
+      <p class="modal-desc" data-i18n="unlock_desc">
+        OpticReset stays 100% free with zero ads inside your exercise screen thanks to this brief sponsor pause.
+      </p>
+
+      <div id="unlock-ad-slot" class="unlock-ad-box" data-ad-slot="mode_unlock_sponsor">
+        <!-- Managed centrally by js/ads.js -->
+      </div>
+
+      <div class="unlock-progress-track">
+        <div id="unlock-timer-bar" class="unlock-progress-fill" style="width: 0%;"></div>
+      </div>
+      <p id="unlock-countdown-text" class="unlock-count-text">Unlocking in 5s...</p>
+
+      <div class="modal-actions">
+        <button type="button" id="btn-unlock-continue" class="btn btn-primary btn-full" disabled data-i18n="unlock_continue">
+          Continue to Session
+        </button>
+        <button type="button" id="btn-unlock-cancel" class="btn btn-ghost btn-full" data-i18n="btn_cancel">
+          Cancel
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reusable Trust & Legal Modal (About, Science, Privacy, Terms, Contact) -->
+  <div id="modal-trust" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="trust-modal-title" hidden>
+    <div class="modal-card modal-card-lg">
+      <div class="modal-head-row">
+        <h3 id="trust-modal-title" class="modal-title">About OpticReset</h3>
+        <button type="button" id="btn-trust-close" class="modal-close-btn" aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="trust-modal-body" class="modal-scroll-body">
+        <!-- Populated in pure English or pure Hindi by js/i18n.js & js/app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal (For Clear Data / Reset) -->
+  <div id="modal-confirm" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" hidden>
+    <div class="modal-card">
+      <h3 id="confirm-modal-title" class="modal-title" data-i18n="confirm_reset_title">Reset OpticReset?</h3>
+      <p id="confirm-modal-msg" class="modal-desc" data-i18n="confirm_reset_msg">
+        This will permanently erase your local profile, streaks, and eye check history from this device.
+      </p>
+      <div class="modal-actions-row">
+        <button type="button" id="btn-confirm-no" class="btn btn-secondary" data-i18n="btn_cancel">Cancel</button>
+        <button type="button" id="btn-confirm-yes" class="btn btn-danger" data-i18n="confirm_reset_yes">Yes, Reset All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Toast Feedback Container -->
+  <div id="toast-container" class="toast-container" role="status" aria-live="polite"></div>
+
+  <!-- =========================================================
+       6. MODULAR SCRIPT PIPELINE (STRICT LOAD ORDER)
+       ========================================================= -->
+  <script src="js/i18n.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/network.js" defer></script>
+  <script src="js/audio.js" defer></script>
+  <script src="js/ads.js" defer></script>
+  <script src="js/fatigue-test.js" defer></script>
+  <script src="js/relief-engine.js" defer></script>
+  <script src="js/history-ui.js" defer></script>
+  <script src="js/notifications.js" defer></script>
+  <script src="js/app.js" defer></script>
+
+</body>
+</html>
